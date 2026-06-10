@@ -1,0 +1,15 @@
+export const COMPONENT_DEFS = {
+  AND: { label: 'AND', category: 'gates', inputs: ['in0', 'in1'], outputs: ['out'] },
+  OR: { label: 'OR', category: 'gates', inputs: ['in0', 'in1'], outputs: ['out'] },
+  NOT: { label: 'NOT', category: 'gates', inputs: ['in'], outputs: ['out'] },
+  NAND: { label: 'NAND', category: 'gates', inputs: ['in0', 'in1'], outputs: ['out'] },
+  NOR: { label: 'NOR', category: 'gates', inputs: ['in0', 'in1'], outputs: ['out'] },
+  XOR: { label: 'XOR', category: 'gates', inputs: ['in0', 'in1'], outputs: ['out'] },
+  MUX: { label: '多路选择器', category: 'complex', inputs: ['d0', 'd1', 'sel0'], outputs: ['out'] },
+  DECODER: { label: '译码器', category: 'complex', inputs: ['in0', 'in1'], outputs: ['out0', 'out1', 'out2', 'out3'] },
+  ADDER: { label: '加法器', category: 'complex', inputs: ['a', 'b', 'cin'], outputs: ['sum', 'cout'] },
+  DFF: { label: 'D触发器', category: 'sequential', inputs: ['d', 'clk', 'reset'], outputs: ['q', 'q_bar'] },
+  JKFF: { label: 'JK触发器', category: 'sequential', inputs: ['j', 'k', 'clk', 'reset'], outputs: ['q', 'q_bar'] },
+  INPUT: { label: '输入端口', category: 'io', inputs: [], outputs: ['out'] },
+  OUTPUT: { label: '输出端口', category: 'io', inputs: ['in'], outputs: [] },
+}
